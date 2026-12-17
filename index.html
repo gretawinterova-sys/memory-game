@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pexeso Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <h1>PEXESO</h1>
+        <p class="subtitle">Find all the matching pairs!</p>
+
+        <div class="stats">
+            <div>
+                <span>Moves</span>
+                <strong id="moves">0</strong>
+            </div>
+            <div>
+                <span>Time</span>
+                <strong id="timer">00:00</strong>
+            </div>
+            <div>
+                <span>Pairs</span>
+                <strong id="pairs">0 / 8</strong>
+            </div>
+        </div>
+
+        <div id="game-board" class="game-board"></div>
+
+        <button id="restart">Restart game ↻</button>
+
+        <div id="win-message" class="win-message hidden">
+            <h2>You did it! 🎉</h2>
+            <p>You found all the pairs!</p>
+            <button id="play-again">Play again</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

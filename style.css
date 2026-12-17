@@ -1,0 +1,143 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f5f2eb;
+    color: #242424;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 8px;
+}
+
+.subtitle {
+    color: #777;
+    margin: 8px 0 30px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stats span {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stats strong {
+    font-size: 20px;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.card {
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 14px;
+    background: #283d35;
+    color: white;
+    font-size: 38px;
+    cursor: pointer;
+    transition: transform 0.25s, background 0.25s;
+}
+
+.card:hover:not(.flipped):not(.matched) {
+    transform: translateY(-4px);
+}
+
+.card.flipped,
+.card.matched {
+    background: white;
+    border: 2px solid #283d35;
+    color: #283d35;
+    cursor: default;
+}
+
+.card.matched {
+    background: #dce9df;
+    border-color: #9ab8a0;
+}
+
+#restart, #play-again {
+    margin-top: 25px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #283d35;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#restart:hover, #play-again:hover {
+    background: #466653;
+}
+
+.win-message {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+}
+
+.win-message h2 {
+    margin-bottom: 8px;
+}
+
+.win-message p {
+    color: #777;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 400px) {
+    .game-board {
+        gap: 8px;
+    }
+
+    .card {
+        font-size: 30px;
+    }
+}
